@@ -306,7 +306,7 @@ app.post('/api/chat', async (req, res) => {
   }
 })
 
-app.listen(PORT, '0.0.0.0', () => {
+app.listen(PORT, '::', () => {
   console.log(`VoiceSaathi backend running on port ${PORT}`)
   console.log(`Gemini AI: ${ai ? 'Enabled' : 'Disabled - using fallback'}`)
   console.log(`Gemini model: ${MODEL}`)
