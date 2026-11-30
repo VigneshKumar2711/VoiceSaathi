@@ -1,0 +1,94 @@
+
+@import "tailwindcss";
+
+/* Global page defaults */
+html {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Global light theme */
+html.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Main dark backgrounds */
+html.light .bg-slate-950 {
+  background-color: #f8fafc;
+}
+
+html.light .bg-slate-900 {
+  background-color: #ffffff;
+}
+
+html.light .bg-slate-800 {
+  background-color: #e2e8f0;
+}
+
+/* Glass cards */
+html.light .bg-white\/5 {
+  background-color: #ffffff;
+}
+
+/* Text colours */
+html.light .text-white {
+  color: #0f172a;
+}
+
+html.light .text-slate-300 {
+  color: #475569;
+}
+
+html.light .text-slate-400 {
+  color: #64748b;
+}
+
+html.light .text-slate-500 {
+  color: #64748b;
+}
+
+/* Borders */
+html.light .border-white\/10 {
+  border-color: #e2e8f0;
+}
+
+/* Input backgrounds */
+html.light input,
+html.light textarea {
+  color: #0f172a;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Preserve cyan brand accents */
+html.light .text-cyan-400 {
+  color: #0891b2;
+}
+
+html.light .text-cyan-300 {
+  color: #0891b2;
+}
+
+/* Smooth theme transitions */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+#root {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
